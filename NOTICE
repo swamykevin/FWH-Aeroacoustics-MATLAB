@@ -1,0 +1,30 @@
+OpenCFD-FWH MATLAB Port and Manufactured-Source Benchmarks
+==========================================================
+
+This distribution contains a serial MATLAB reimplementation derived from
+OpenCFD-FWH, Copyright (c) 2023 Keli Zhang, distributed under the MIT License:
+
+    https://github.com/Z-K-L/OpenCFD-FWH
+
+The derived portions include the permeable-surface FW-H propagation algorithm,
+file interface, natural-cubic interpolation procedure, and the analytical
+monopole and dipole tutorial formulations. The upstream implementation is
+Fortran 90 and includes MPI/OpenMP variants; this MATLAB port is serial.
+
+MATLAB port, refactoring, revised source/flow conditions, validation metrics,
+plot redesign, and documentation:
+
+    Swamy Kevin Savio, 2025-2026
+
+The compact Q11=-Q22 quadrupole benchmark is an added manufactured-field test.
+It checks reconstruction through permeable-surface thickness and loading terms.
+It is not part of the original OpenCFD-FWH tutorials and does not implement an
+explicit FW-H/Lighthill volume-quadrupole integral.
+
+Academic attribution
+--------------------
+
+K. Zhang, C. Yu, P. Liu, and X. Li, "An MPI-OpenMP mixing parallel open source
+FW-H code for aeroacoustics calculation," arXiv:2312.16263, 2023.
+
+Retain this NOTICE and the LICENSE file in source and binary redistributions.

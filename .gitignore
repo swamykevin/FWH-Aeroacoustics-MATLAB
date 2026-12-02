@@ -1,0 +1,14 @@
+# Generated FW-H surface datasets, solver outputs, and PNG figures
+outputs/
+
+# MATLAB editor, profiler, and crash artifacts
+*.asv
+*.m~
+*.mlappinstall
+*.prf
+matlab_crash_dump.*
+slprj/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db

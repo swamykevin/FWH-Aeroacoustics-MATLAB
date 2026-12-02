@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: >-
+  If you use this MATLAB port, cite both this software and the original
+  OpenCFD-FWH work by Zhang and co-authors.
+title: OpenCFD-FWH MATLAB Port and Manufactured-Source Benchmarks
+type: software
+authors:
+  - family-names: Swamy
+    given-names: Kevin Savio
+version: 1.0.0
+date-released: 2026-08-15
+license: MIT
+keywords:
+  - aeroacoustics
+  - Ffowcs Williams-Hawkings
+  - MATLAB
+  - monopole
+  - dipole
+  - quadrupole
+references:
+  - type: software
+    title: OpenCFD-FWH
+    authors:
+      - family-names: Zhang
+        given-names: Keli
+    year: 2023
+    url: https://github.com/Z-K-L/OpenCFD-FWH
+  - type: article
+    title: An MPI-OpenMP mixing parallel open source FW-H code for aeroacoustics calculation
+    authors:
+      - family-names: Zhang
+        given-names: Keli
+      - family-names: Yu
+        given-names: Changping
+      - family-names: Liu
+        given-names: Peiqing
+      - family-names: Li
+        given-names: Xinliang
+    year: 2023
+    url: https://arxiv.org/abs/2312.16263
